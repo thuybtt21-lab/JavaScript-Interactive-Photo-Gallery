@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="addTabIndex()">
+  <a href="#main" class="skip">Skip to Main Content</a>
+
+  <header>
+    <nav class="flex nav-links">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="parks.html">Parks</a>
+    </nav>
+    <h1>Interactive Gallery</h1>
+  </header>
+
+  <main id="main">
+    <div id="image">
+      Hover over an image below to display here.
+    </div>
+
+    <div class="grid preview-gallery">
+      <img class="preview"
+           src="images/img1.jpg"
+           alt="Mountain landscape"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/img2.jpg"
+           alt="Forest path"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/img3.jpg"
+           alt="Lake view"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/img4.jpg"
+           alt="Beach sunset"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/img5.jpg"
+           alt="Green valley"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="images/img6.jpg"
+           alt="Nature scene"
+           onmouseover="upDate(this)"
+           onmouseout="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+    </div>
+  </main>
+
+  <footer>
+    <p>Gallery Page</p>
+  </footer>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
